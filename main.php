@@ -74,17 +74,17 @@ $loginError = isset($_GET["login_error"]);
     <div id="controls" class="hidden">
     <div class="slider-group">
          <label for="hue">Árnyalat: <span id="hue-val">180</span>°</label>
-        <input type="range" id="hue" min="0" max="360" value="180">
+        <input type="range" id="hue" min="0" max="360" value="180" class="csuszka">
     </div>
 
     <div class="slider-group">
          <label for="sat">Telítettség: <span id="sat-val">50</span>%</label>
-        <input type="range" id="sat" min="0" max="100" value="50">
+        <input type="range" id="sat" min="1" max="100" value="50" class="csuszka">
     </div>
 
     <div class="slider-group">
         <label for="light">Világosság: <span id="light-val">50</span>%</label>
-        <input type="range" id="light" min="0" max="100" value="50">
+        <input type="range" id="light" min="1" max="100" value="50" class="csuszka">
     </div>
     <button id="guess-btn">Tipp leadása</button>
     </div>
