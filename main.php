@@ -67,35 +67,26 @@ $loginError = isset($_GET["login_error"]);
     <button class="jatekBtn">Játék</button>
     </div>
     <p></p>
-    <div class="jatekhelye">
-       <p id="status-text">Kattints a Játék gombra!</p>
-          
-            
-    <div id="controls" class="hidden">
-    <div class="slider-group">
-         <label for="hue">Árnyalat: <span id="hue-val">180</span>°</label>
-        <input type="range" id="hue" min="0" max="360" value="180" class="csuszka">
+    <div class="jatekhelye"> 
+        <p id="status-text">Kattints a Játék gombra!</p>
+        <button id="guess-btn">Tipp leadása</button>
+        <input type="range" id="slider1" min="0" max="255" value="128" class="w-full" oninput="onSliderChange()" style="background: linear-gradient(to right, rgb(0, 128, 128), rgb(255, 128, 128));">
     </div>
-
-    <div class="slider-group">
-         <label for="sat">Telítettség: <span id="sat-val">50</span>%</label>
-        <input type="range" id="sat" min="1" max="100" value="50" class="csuszka">
-    </div>
-
-    <div class="slider-group">
-        <label for="light">Világosság: <span id="light-val">50</span>%</label>
-        <input type="range" id="light" min="1" max="100" value="50" class="csuszka">
-    </div>
-    <button id="guess-btn">Tipp leadása</button>
-    </div>
+</div>  
+    
+       
 
 
 
-
-
-
-    </div>    
+    
+ </div>    
 </div>
+
+
+
+
+
+
 
 <?php if (!$loggedIn): ?>
 
@@ -130,7 +121,7 @@ $loginError = isset($_GET["login_error"]);
     <div class="imgcontainer">
     <span onclick="document.getElementById('id1').style.display='none'" class="close1" title="Close Modal">&times;</span>
     </div>
-  <form class="modal-content1 animate" action="register.php" method="post">
+  <form class="modal-content1 animate" action="regist.php" method="post">
     <div class="container1">
       <h1>Register</h1>
       <hr>

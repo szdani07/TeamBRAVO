@@ -353,6 +353,11 @@ margin-right: 30px;
   font-size: 20px;
   border-radius: 15px;
   border: 2px solid black ;
+  
+}
+
+.jatekBtn:hover{
+  cursor: pointer;
 }
 
 .jatekhelye
@@ -363,9 +368,12 @@ margin-right: 30px;
     border-radius: 15px;
 }
 /* ------------------------ */
-.slider-group {
-    margin-bottom: 15px;
-    text-align: left;
+input[type="range"] {
+  appearance: none;
+  border-radius: 9999px;
+  height: 12px;
+  cursor: pointer;
+  outline: none;
 }
 
 
