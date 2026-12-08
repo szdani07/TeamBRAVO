@@ -2,9 +2,9 @@
 -- version 5.2.3
 -- https://www.phpmyadmin.net/
 --
--- Host: localhost:3306
--- Generation Time: Sep 29, 2026 at 12:14 PM
--- Server version: 8.4.3
+-- Host: localhost:8889
+-- Generation Time: Nov 17, 2026 at 01:26 PM
+-- Server version: 8.0.44
 -- PHP Version: 8.3.30
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
@@ -20,8 +20,6 @@ SET time_zone = "+00:00";
 --
 -- Database: `minigames`
 --
-CREATE DATABASE IF NOT EXISTS `minigames` DEFAULT CHARACTER SET utf8mb3 COLLATE utf8mb3_hungarian_ci;
-USE `minigames`;
 
 -- --------------------------------------------------------
 
@@ -31,7 +29,7 @@ USE `minigames`;
 
 CREATE TABLE `games` (
   `game_id` int NOT NULL,
-  `game_name` varchar(32) COLLATE utf8mb3_hungarian_ci NOT NULL
+  `game_name` varchar(32) CHARACTER SET utf8mb3 COLLATE utf8mb3_hungarian_ci NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_hungarian_ci;
 
 -- --------------------------------------------------------
@@ -56,8 +54,8 @@ CREATE TABLE `gamestats` (
 
 CREATE TABLE `profil` (
   `user_id` int NOT NULL,
-  `username` varchar(32) COLLATE utf8mb3_hungarian_ci NOT NULL,
-  `password_hash` int NOT NULL,
+  `email` varchar(32) CHARACTER SET utf8mb3 COLLATE utf8mb3_hungarian_ci NOT NULL,
+  `password` varchar(32) CHARACTER SET utf8mb3 COLLATE utf8mb3_hungarian_ci NOT NULL,
   `join_date` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_hungarian_ci;
 
@@ -85,7 +83,7 @@ ALTER TABLE `gamestats`
 --
 ALTER TABLE `profil`
   ADD PRIMARY KEY (`user_id`),
-  ADD KEY `username` (`username`) USING BTREE;
+  ADD KEY `username` (`email`) USING BTREE;
 
 --
 -- AUTO_INCREMENT for dumped tables
